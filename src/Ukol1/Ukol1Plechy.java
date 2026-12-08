@@ -16,8 +16,7 @@ public class Ukol1Plechy {
         plechy.add(1, "Linecké");
         plechy.set(plechy.size() - 1, "Kokosky");
         plechy.removeIf("Připálené"::equals);
-        int plechySize = plechy.size();
         System.out.println("Seznam plechů: " + plechy);
-        System.out.println("Počet plechů: " + plechySize);
+        System.out.println("Počet plechů: " + plechy.size());
     }
 }

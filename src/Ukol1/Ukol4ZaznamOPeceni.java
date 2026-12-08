@@ -4,7 +4,11 @@ import java.util.Arrays;
 
 public class Ukol4ZaznamOPeceni {
     public static void main(String[] args) {
+
+
+
         String[] zaznam = zaznamOPeceni("Perníčky", 12);
+
         System.out.println(Arrays.toString(zaznam));
     }
 
@@ -19,7 +23,9 @@ public class Ukol4ZaznamOPeceni {
         String puvodniText = buffer.toString();
 
         buffer.insert(0, "HOTOVO: ");
+
         buffer.append("!");
+
 
         return new String[]{puvodniText, buffer.toString()};
     }
