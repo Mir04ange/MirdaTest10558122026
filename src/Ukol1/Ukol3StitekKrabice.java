@@ -5,6 +5,8 @@ import java.util.Arrays;
 import java.util.HashSet;
 import java.util.Set;
 
+import static java.lang.StringTemplate.*;
+
 public class Ukol3StitekKrabice {
     public static void main(String[] args) {
         ArrayList<String> cukrovi = new ArrayList<>(Arrays.asList(
@@ -40,6 +42,9 @@ public class Ukol3StitekKrabice {
         if (builder.length() == 0) {
             return "Krabice je prázdná.";
         }
+
+
+       // builder.offsetByCodePoints(0, builder.length());
 
         return "Náplň krabice: " + builder;
     }
